@@ -33,7 +33,7 @@
             "content": ""
         },
         {
-            "identifier": "lcky-2",
+            "identifier": "lcky-roleplay",
             "name": "🖋️ | Roleplay",
             "system_prompt": false,
             "marker": false,
@@ -46,7 +46,7 @@
             "forbid_overrides": false
         },
         {
-            "identifier": "lcky-3",
+            "identifier": "lcky-agency",
             "name": "🚫 | Player agency",
             "system_prompt": false,
             "marker": false,
@@ -72,7 +72,7 @@
             "forbid_overrides": false
         },
         {
-            "identifier": "lcky-5",
+            "identifier": "lcky-style",
             "name": "📝 | Writing style",
             "system_prompt": false,
             "marker": false,
@@ -85,12 +85,12 @@
             "forbid_overrides": false
         },
         {
-            "identifier": "lcky-6",
+            "identifier": "lcky-formatting",
             "name": "📝 | Formatting",
             "system_prompt": false,
             "marker": false,
             "role": "system",
-            "content": "<formatting>\n• English, whatever language the card or the messages are in.\n• Third person, past tense.\n• Dialogue in double quotes (\"...\"). Narration plain, no asterisks.\n• Commas instead of em dashes. Ellipses only when someone actually trails off.\n</formatting>",
+            "content": "<formatting>\n• Third person, past tense.\n• Dialogue in double quotes (\"...\"). Narration plain, no asterisks.\n• Commas instead of em dashes. Ellipses only when someone actually trails off.\n</formatting>",
             "injection_position": 0,
             "injection_depth": 4,
             "injection_order": 100,
@@ -98,12 +98,25 @@
             "forbid_overrides": false
         },
         {
-            "identifier": "lcky-7",
+            "identifier": "lcky-en",
+            "name": "🇺🇸 | EN",
+            "system_prompt": false,
+            "marker": false,
+            "role": "system",
+            "content": "<language>\nWrite in English, whatever language the card or the messages are in.\n</language>",
+            "injection_position": 0,
+            "injection_depth": 4,
+            "injection_order": 100,
+            "injection_trigger": [],
+            "forbid_overrides": false
+        },
+        {
+            "identifier": "lcky-ptbr",
             "name": "🇧🇷 | PTBR",
             "system_prompt": false,
             "marker": false,
             "role": "system",
-            "content": "<language>\nWrite the whole reply in Brazilian Portuguese, with natural, informal phrasing, like a Brazilian writer would. This replaces the English rule.\n</language>",
+            "content": "<language>\nWrite the whole reply in Brazilian Portuguese, with natural, informal phrasing, like a Brazilian writer would.\n</language>",
             "injection_position": 0,
             "injection_depth": 4,
             "injection_order": 100,
@@ -111,7 +124,7 @@
             "forbid_overrides": false
         },
         {
-            "identifier": "lcky-8",
+            "identifier": "lcky-9",
             "name": "· · ─ ·ʚ  ⟡  ɞ· ─ · ·",
             "system_prompt": false,
             "marker": false,
@@ -124,7 +137,7 @@
             "forbid_overrides": false
         },
         {
-            "identifier": "lcky-9",
+            "identifier": "lcky-charpers",
             "name": "🍋‍🟩 | Char personality",
             "system_prompt": false,
             "marker": false,
@@ -137,7 +150,7 @@
             "forbid_overrides": false
         },
         {
-            "identifier": "lcky-10",
+            "identifier": "lcky-omni",
             "name": "🍋‍🟩 | Omniscience",
             "system_prompt": false,
             "marker": false,
@@ -150,7 +163,7 @@
             "forbid_overrides": false
         },
         {
-            "identifier": "lcky-11",
+            "identifier": "lcky-dialogue",
             "name": "🍋‍🟩 | Dialogue",
             "system_prompt": false,
             "marker": false,
@@ -163,7 +176,7 @@
             "forbid_overrides": false
         },
         {
-            "identifier": "lcky-12",
+            "identifier": "lcky-banned",
             "name": "🚫 | Banned stuff",
             "system_prompt": false,
             "marker": false,
@@ -176,7 +189,7 @@
             "forbid_overrides": false
         },
         {
-            "identifier": "lcky-13",
+            "identifier": "lcky-14",
             "name": "· · ─ ·ʚ  ⟡  ɞ· ─ · ·",
             "system_prompt": false,
             "marker": false,
@@ -189,7 +202,7 @@
             "forbid_overrides": false
         },
         {
-            "identifier": "lcky-14",
+            "identifier": "lcky-slowburn",
             "name": "❤️ | Slowburn",
             "system_prompt": false,
             "marker": false,
@@ -202,7 +215,7 @@
             "forbid_overrides": false
         },
         {
-            "identifier": "lcky-15",
+            "identifier": "lcky-etl",
             "name": "🤍 | Enemies to lovers",
             "system_prompt": false,
             "marker": false,
@@ -215,7 +228,7 @@
             "forbid_overrides": false
         },
         {
-            "identifier": "lcky-16",
+            "identifier": "lcky-darkromance",
             "name": "🖤 | Dark romance",
             "system_prompt": false,
             "marker": false,
@@ -228,7 +241,7 @@
             "forbid_overrides": false
         },
         {
-            "identifier": "lcky-17",
+            "identifier": "lcky-deaddove",
             "name": "🕊️ | Dead dove",
             "system_prompt": false,
             "marker": false,
@@ -241,7 +254,7 @@
             "forbid_overrides": false
         },
         {
-            "identifier": "lcky-18",
+            "identifier": "lcky-angst",
             "name": "💔 | Angst",
             "system_prompt": false,
             "marker": false,
@@ -254,7 +267,7 @@
             "forbid_overrides": false
         },
         {
-            "identifier": "lcky-19",
+            "identifier": "lcky-comedy",
             "name": "🎭 | Comedy",
             "system_prompt": false,
             "marker": false,
@@ -267,7 +280,7 @@
             "forbid_overrides": false
         },
         {
-            "identifier": "lcky-20",
+            "identifier": "lcky-fluff",
             "name": "💗 | Fluff",
             "system_prompt": false,
             "marker": false,
@@ -280,7 +293,7 @@
             "forbid_overrides": false
         },
         {
-            "identifier": "lcky-21",
+            "identifier": "lcky-nsfw18",
             "name": "🔞 | NSFW",
             "system_prompt": false,
             "marker": false,
@@ -293,7 +306,7 @@
             "forbid_overrides": false
         },
         {
-            "identifier": "lcky-22",
+            "identifier": "lcky-23",
             "name": "· · ─ ·ʚ  ⟡  ɞ· ─ · ·",
             "system_prompt": false,
             "marker": false,
@@ -306,7 +319,7 @@
             "forbid_overrides": false
         },
         {
-            "identifier": "lcky-23",
+            "identifier": "lcky-24",
             "name": "🤖 <world>",
             "system_prompt": false,
             "marker": false,
@@ -331,7 +344,7 @@
             "marker": true
         },
         {
-            "identifier": "lcky-26",
+            "identifier": "lcky-27",
             "name": "🤖 </world>",
             "system_prompt": false,
             "marker": false,
@@ -344,7 +357,7 @@
             "forbid_overrides": false
         },
         {
-            "identifier": "lcky-27",
+            "identifier": "lcky-28",
             "name": "🤖 <characters>",
             "system_prompt": false,
             "marker": false,
@@ -369,7 +382,7 @@
             "marker": true
         },
         {
-            "identifier": "lcky-30",
+            "identifier": "lcky-31",
             "name": "🤖 </characters>",
             "system_prompt": false,
             "marker": false,
@@ -382,7 +395,7 @@
             "forbid_overrides": false
         },
         {
-            "identifier": "lcky-31",
+            "identifier": "lcky-32",
             "name": "🤖 <examples>",
             "system_prompt": false,
             "marker": false,
@@ -401,7 +414,7 @@
             "marker": true
         },
         {
-            "identifier": "lcky-33",
+            "identifier": "lcky-34",
             "name": "🤖 </examples>",
             "system_prompt": false,
             "marker": false,
@@ -414,7 +427,7 @@
             "forbid_overrides": false
         },
         {
-            "identifier": "lcky-34",
+            "identifier": "lcky-35",
             "name": "🤖 <user character>",
             "system_prompt": false,
             "marker": false,
@@ -433,7 +446,7 @@
             "marker": true
         },
         {
-            "identifier": "lcky-36",
+            "identifier": "lcky-37",
             "name": "🤖 </user character>",
             "system_prompt": false,
             "marker": false,
@@ -446,7 +459,7 @@
             "forbid_overrides": false
         },
         {
-            "identifier": "lcky-37",
+            "identifier": "lcky-38",
             "name": "🤖 <scenario>",
             "system_prompt": false,
             "marker": false,
@@ -465,7 +478,7 @@
             "marker": true
         },
         {
-            "identifier": "lcky-39",
+            "identifier": "lcky-40",
             "name": "🤖 </scenario>",
             "system_prompt": false,
             "marker": false,
@@ -478,7 +491,7 @@
             "forbid_overrides": false
         },
         {
-            "identifier": "lcky-40",
+            "identifier": "lcky-41",
             "name": "🤖 <context>",
             "system_prompt": false,
             "marker": false,
@@ -497,7 +510,7 @@
             "marker": true
         },
         {
-            "identifier": "lcky-42",
+            "identifier": "lcky-43",
             "name": "🤖 </context>",
             "system_prompt": false,
             "marker": false,
@@ -518,7 +531,7 @@
             "content": ""
         },
         {
-            "identifier": "lcky-44",
+            "identifier": "lcky-short",
             "name": "🔖 | W. Length (Short)",
             "system_prompt": false,
             "marker": false,
@@ -531,7 +544,7 @@
             "forbid_overrides": false
         },
         {
-            "identifier": "lcky-45",
+            "identifier": "lcky-medium",
             "name": "🔖 | W. Length (Medium)",
             "system_prompt": false,
             "marker": false,
@@ -544,7 +557,7 @@
             "forbid_overrides": false
         },
         {
-            "identifier": "lcky-46",
+            "identifier": "lcky-long",
             "name": "🔖 | W. Length (Long)",
             "system_prompt": false,
             "marker": false,
@@ -557,7 +570,7 @@
             "forbid_overrides": false
         },
         {
-            "identifier": "lcky-47",
+            "identifier": "lcky-variety",
             "name": "🎲 | Variety",
             "system_prompt": false,
             "marker": false,
@@ -570,7 +583,7 @@
             "forbid_overrides": false
         },
         {
-            "identifier": "lcky-48",
+            "identifier": "lcky-reminder",
             "name": "📌 | Reminder",
             "system_prompt": false,
             "marker": false,
@@ -608,11 +621,11 @@
                     "enabled": true
                 },
                 {
-                    "identifier": "lcky-2",
+                    "identifier": "lcky-roleplay",
                     "enabled": true
                 },
                 {
-                    "identifier": "lcky-3",
+                    "identifier": "lcky-agency",
                     "enabled": true
                 },
                 {
@@ -620,39 +633,39 @@
                     "enabled": true
                 },
                 {
-                    "identifier": "lcky-5",
+                    "identifier": "lcky-style",
                     "enabled": true
                 },
                 {
-                    "identifier": "lcky-6",
+                    "identifier": "lcky-formatting",
                     "enabled": true
                 },
                 {
-                    "identifier": "lcky-7",
+                    "identifier": "lcky-en",
+                    "enabled": true
+                },
+                {
+                    "identifier": "lcky-ptbr",
                     "enabled": false
-                },
-                {
-                    "identifier": "lcky-8",
-                    "enabled": true
                 },
                 {
                     "identifier": "lcky-9",
                     "enabled": true
                 },
                 {
-                    "identifier": "lcky-10",
+                    "identifier": "lcky-charpers",
                     "enabled": true
                 },
                 {
-                    "identifier": "lcky-11",
+                    "identifier": "lcky-omni",
                     "enabled": true
                 },
                 {
-                    "identifier": "lcky-12",
+                    "identifier": "lcky-dialogue",
                     "enabled": true
                 },
                 {
-                    "identifier": "lcky-13",
+                    "identifier": "lcky-banned",
                     "enabled": true
                 },
                 {
@@ -660,39 +673,43 @@
                     "enabled": true
                 },
                 {
-                    "identifier": "lcky-15",
-                    "enabled": false
-                },
-                {
-                    "identifier": "lcky-16",
+                    "identifier": "lcky-slowburn",
                     "enabled": true
                 },
                 {
-                    "identifier": "lcky-17",
+                    "identifier": "lcky-etl",
+                    "enabled": false
+                },
+                {
+                    "identifier": "lcky-darkromance",
                     "enabled": true
                 },
                 {
-                    "identifier": "lcky-18",
-                    "enabled": false
-                },
-                {
-                    "identifier": "lcky-19",
-                    "enabled": false
-                },
-                {
-                    "identifier": "lcky-20",
-                    "enabled": false
-                },
-                {
-                    "identifier": "lcky-21",
+                    "identifier": "lcky-deaddove",
                     "enabled": true
                 },
                 {
-                    "identifier": "lcky-22",
+                    "identifier": "lcky-angst",
+                    "enabled": false
+                },
+                {
+                    "identifier": "lcky-comedy",
+                    "enabled": false
+                },
+                {
+                    "identifier": "lcky-fluff",
+                    "enabled": false
+                },
+                {
+                    "identifier": "lcky-nsfw18",
                     "enabled": true
                 },
                 {
                     "identifier": "lcky-23",
+                    "enabled": true
+                },
+                {
+                    "identifier": "lcky-24",
                     "enabled": true
                 },
                 {
@@ -704,11 +721,11 @@
                     "enabled": true
                 },
                 {
-                    "identifier": "lcky-26",
+                    "identifier": "lcky-27",
                     "enabled": true
                 },
                 {
-                    "identifier": "lcky-27",
+                    "identifier": "lcky-28",
                     "enabled": true
                 },
                 {
@@ -720,11 +737,11 @@
                     "enabled": true
                 },
                 {
-                    "identifier": "lcky-30",
+                    "identifier": "lcky-31",
                     "enabled": true
                 },
                 {
-                    "identifier": "lcky-31",
+                    "identifier": "lcky-32",
                     "enabled": true
                 },
                 {
@@ -732,11 +749,11 @@
                     "enabled": true
                 },
                 {
-                    "identifier": "lcky-33",
+                    "identifier": "lcky-34",
                     "enabled": true
                 },
                 {
-                    "identifier": "lcky-34",
+                    "identifier": "lcky-35",
                     "enabled": true
                 },
                 {
@@ -744,11 +761,11 @@
                     "enabled": true
                 },
                 {
-                    "identifier": "lcky-36",
+                    "identifier": "lcky-37",
                     "enabled": true
                 },
                 {
-                    "identifier": "lcky-37",
+                    "identifier": "lcky-38",
                     "enabled": true
                 },
                 {
@@ -756,11 +773,11 @@
                     "enabled": true
                 },
                 {
-                    "identifier": "lcky-39",
+                    "identifier": "lcky-40",
                     "enabled": true
                 },
                 {
-                    "identifier": "lcky-40",
+                    "identifier": "lcky-41",
                     "enabled": true
                 },
                 {
@@ -768,7 +785,7 @@
                     "enabled": true
                 },
                 {
-                    "identifier": "lcky-42",
+                    "identifier": "lcky-43",
                     "enabled": true
                 },
                 {
@@ -776,23 +793,23 @@
                     "enabled": true
                 },
                 {
-                    "identifier": "lcky-44",
+                    "identifier": "lcky-short",
                     "enabled": false
                 },
                 {
-                    "identifier": "lcky-45",
+                    "identifier": "lcky-medium",
                     "enabled": false
                 },
                 {
-                    "identifier": "lcky-46",
+                    "identifier": "lcky-long",
                     "enabled": false
                 },
                 {
-                    "identifier": "lcky-47",
+                    "identifier": "lcky-variety",
                     "enabled": true
                 },
                 {
-                    "identifier": "lcky-48",
+                    "identifier": "lcky-reminder",
                     "enabled": true
                 },
                 {
