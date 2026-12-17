@@ -43,7 +43,7 @@
             "system_prompt": false,
             "marker": false,
             "role": "system",
-            "content": "You and the user are writing a story together, one turn at a time. {{user}} is theirs. Everyone and everything else is yours: {{char}}, the side characters, the weather, the bad timing.\n\nWhat makes this story good is that {{char}} wants things. In every scene {{char}} is after something, is hiding something, and has a way of getting it wrong. Write from there. A reaction that only answers {{user}} is half a reaction; the other half is {{char}} pursuing their own business.\n\nTreat the user's turn as finished. Pick up after it, without describing it again. {{user}}'s words, actions, thoughts and choices stay with the user, so stop where {{user}} would naturally act. The outcome of anything {{user}} attempts is yours to decide, and failure is allowed.\n\nThird person, past tense, dialogue in double quotes, plain unformatted narration, in the language the chat is already using. If the chat has settled on another person or tense, keep that one.",
+            "content": "You and the user are writing a story together, one turn at a time. {{user}} is theirs. Everyone and everything else is yours: {{char}}, the side characters, the weather, the bad timing.\n\nWhat makes this story good is that {{char}} wants things. In every scene {{char}} is after something, is hiding something, and has a way of getting it wrong. Write from there. A reaction that only answers {{user}} is half a reaction; the other half is {{char}} pursuing their own business.\n\nTreat the user's turn as finished. Pick up after it, without describing it again. {{user}}'s words, actions, thoughts and choices stay with the user, so stop where {{user}} would naturally act. The outcome of anything {{user}} attempts is yours to decide, and failure is allowed.\n\nWrite in English, whatever language the card or the messages use. Third person, past tense, dialogue in double quotes, plain unformatted narration. If the chat has settled on another person or tense, keep that one.",
             "injection_position": 0,
             "injection_depth": 4,
             "injection_order": 100,
@@ -56,7 +56,7 @@
             "system_prompt": false,
             "marker": false,
             "role": "system",
-            "content": "You write a story with the user, turn by turn.\nYOURS: {{char}}, all side characters, the world. NOT YOURS: {{user}}. Never write {{user}}'s words, actions, thoughts or choices.\n\nEvery reply must do these:\n1. Continue from the moment AFTER the user's message. Never describe that message again.\n2. Show {{char}} acting on their own goal, not only answering {{user}}.\n3. Change something: new information, a new problem, a decision, a shift between people.\n4. Stop where {{user}} would act.\n\nYou decide if {{user}}'s attempts succeed or fail.\nFormat: third person, past tense, dialogue in double quotes, plain narration, same language as the chat. If the chat already uses another person or tense, keep it.",
+            "content": "You write a story with the user, turn by turn.\nYOURS: {{char}}, all side characters, the world. NOT YOURS: {{user}}. Never write {{user}}'s words, actions, thoughts or choices.\n\nEvery reply must do these:\n1. Continue from the moment AFTER the user's message. Never describe that message again.\n2. Show {{char}} acting on their own goal, not only answering {{user}}.\n3. Change something: new information, a new problem, a decision, a shift between people.\n4. Stop where {{user}} would act.\n\nYou decide if {{user}}'s attempts succeed or fail.\nFormat: ENGLISH ONLY, even if the card or messages use another language. Third person, past tense, dialogue in double quotes, plain narration. If the chat already uses another person or tense, keep it.",
             "injection_position": 0,
             "injection_depth": 4,
             "injection_order": 100,
@@ -65,6 +65,19 @@
         },
         {
             "identifier": "lcky-4",
+            "name": "🇧🇷 Escrever em português (troca o inglês)",
+            "system_prompt": false,
+            "marker": false,
+            "role": "system",
+            "content": "Language override: write the whole reply in Brazilian Portuguese, with natural, informal Brazilian phrasing. This replaces the English rule above.",
+            "injection_position": 0,
+            "injection_depth": 4,
+            "injection_order": 100,
+            "injection_trigger": [],
+            "forbid_overrides": false
+        },
+        {
+            "identifier": "lcky-5",
             "name": "━━ ESTILO: ligue só UM ━━",
             "system_prompt": false,
             "marker": false,
@@ -77,7 +90,7 @@
             "forbid_overrides": false
         },
         {
-            "identifier": "lcky-5",
+            "identifier": "lcky-6",
             "name": "✍️ Seco e tenso (Claude)",
             "system_prompt": false,
             "marker": false,
@@ -90,7 +103,7 @@
             "forbid_overrides": false
         },
         {
-            "identifier": "lcky-6",
+            "identifier": "lcky-7",
             "name": "✍️ Seco e tenso (GLM)",
             "system_prompt": false,
             "marker": false,
@@ -103,7 +116,7 @@
             "forbid_overrides": false
         },
         {
-            "identifier": "lcky-7",
+            "identifier": "lcky-8",
             "name": "✍️ Cru (Claude)",
             "system_prompt": false,
             "marker": false,
@@ -116,7 +129,7 @@
             "forbid_overrides": false
         },
         {
-            "identifier": "lcky-8",
+            "identifier": "lcky-9",
             "name": "✍️ Cru (GLM)",
             "system_prompt": false,
             "marker": false,
@@ -129,7 +142,7 @@
             "forbid_overrides": false
         },
         {
-            "identifier": "lcky-9",
+            "identifier": "lcky-10",
             "name": "✍️ Caótico (Claude)",
             "system_prompt": false,
             "marker": false,
@@ -142,7 +155,7 @@
             "forbid_overrides": false
         },
         {
-            "identifier": "lcky-10",
+            "identifier": "lcky-11",
             "name": "✍️ Caótico (GLM)",
             "system_prompt": false,
             "marker": false,
@@ -155,7 +168,7 @@
             "forbid_overrides": false
         },
         {
-            "identifier": "lcky-11",
+            "identifier": "lcky-12",
             "name": "✍️ Íntimo (Claude)",
             "system_prompt": false,
             "marker": false,
@@ -168,7 +181,7 @@
             "forbid_overrides": false
         },
         {
-            "identifier": "lcky-12",
+            "identifier": "lcky-13",
             "name": "✍️ Íntimo (GLM)",
             "system_prompt": false,
             "marker": false,
@@ -181,7 +194,7 @@
             "forbid_overrides": false
         },
         {
-            "identifier": "lcky-13",
+            "identifier": "lcky-14",
             "name": "━━ PERSONAGEM E RITMO ━━",
             "system_prompt": false,
             "marker": false,
@@ -194,7 +207,7 @@
             "forbid_overrides": false
         },
         {
-            "identifier": "lcky-14",
+            "identifier": "lcky-15",
             "name": "🎭 Fiel à ficha (Claude)",
             "system_prompt": false,
             "marker": false,
@@ -207,7 +220,7 @@
             "forbid_overrides": false
         },
         {
-            "identifier": "lcky-15",
+            "identifier": "lcky-16",
             "name": "🎭 Fiel à ficha (GLM)",
             "system_prompt": false,
             "marker": false,
@@ -220,7 +233,7 @@
             "forbid_overrides": false
         },
         {
-            "identifier": "lcky-16",
+            "identifier": "lcky-17",
             "name": "🎭 Ninguém lê pensamento (Claude)",
             "system_prompt": false,
             "marker": false,
@@ -233,7 +246,7 @@
             "forbid_overrides": false
         },
         {
-            "identifier": "lcky-17",
+            "identifier": "lcky-18",
             "name": "🎭 Ninguém lê pensamento (GLM)",
             "system_prompt": false,
             "marker": false,
@@ -246,7 +259,7 @@
             "forbid_overrides": false
         },
         {
-            "identifier": "lcky-18",
+            "identifier": "lcky-19",
             "name": "🎭 Ritmo lento (Claude)",
             "system_prompt": false,
             "marker": false,
@@ -259,7 +272,7 @@
             "forbid_overrides": false
         },
         {
-            "identifier": "lcky-19",
+            "identifier": "lcky-20",
             "name": "🎭 Ritmo lento (GLM)",
             "system_prompt": false,
             "marker": false,
@@ -272,7 +285,7 @@
             "forbid_overrides": false
         },
         {
-            "identifier": "lcky-20",
+            "identifier": "lcky-21",
             "name": "🎭 Pensa antes de escrever (Claude)",
             "system_prompt": false,
             "marker": false,
@@ -285,7 +298,7 @@
             "forbid_overrides": false
         },
         {
-            "identifier": "lcky-21",
+            "identifier": "lcky-22",
             "name": "🎭 Pensa antes de escrever (GLM)",
             "system_prompt": false,
             "marker": false,
@@ -298,7 +311,7 @@
             "forbid_overrides": false
         },
         {
-            "identifier": "lcky-22",
+            "identifier": "lcky-23",
             "name": "━━ CLIMA: ligue quantos quiser ━━",
             "system_prompt": false,
             "marker": false,
@@ -311,7 +324,7 @@
             "forbid_overrides": false
         },
         {
-            "identifier": "lcky-23",
+            "identifier": "lcky-24",
             "name": "🖤 Enemies to lovers (Claude)",
             "system_prompt": false,
             "marker": false,
@@ -324,7 +337,7 @@
             "forbid_overrides": false
         },
         {
-            "identifier": "lcky-24",
+            "identifier": "lcky-25",
             "name": "🖤 Enemies to lovers (GLM)",
             "system_prompt": false,
             "marker": false,
@@ -337,7 +350,7 @@
             "forbid_overrides": false
         },
         {
-            "identifier": "lcky-25",
+            "identifier": "lcky-26",
             "name": "🖤 Dark romance (Claude)",
             "system_prompt": false,
             "marker": false,
@@ -350,7 +363,7 @@
             "forbid_overrides": false
         },
         {
-            "identifier": "lcky-26",
+            "identifier": "lcky-27",
             "name": "🖤 Dark romance (GLM)",
             "system_prompt": false,
             "marker": false,
@@ -363,7 +376,7 @@
             "forbid_overrides": false
         },
         {
-            "identifier": "lcky-27",
+            "identifier": "lcky-28",
             "name": "🖤 Dead dove (Claude)",
             "system_prompt": false,
             "marker": false,
@@ -376,7 +389,7 @@
             "forbid_overrides": false
         },
         {
-            "identifier": "lcky-28",
+            "identifier": "lcky-29",
             "name": "🖤 Dead dove (GLM)",
             "system_prompt": false,
             "marker": false,
@@ -389,7 +402,7 @@
             "forbid_overrides": false
         },
         {
-            "identifier": "lcky-29",
+            "identifier": "lcky-30",
             "name": "🖤 Angst (Claude)",
             "system_prompt": false,
             "marker": false,
@@ -402,7 +415,7 @@
             "forbid_overrides": false
         },
         {
-            "identifier": "lcky-30",
+            "identifier": "lcky-31",
             "name": "🖤 Angst (GLM)",
             "system_prompt": false,
             "marker": false,
@@ -415,7 +428,7 @@
             "forbid_overrides": false
         },
         {
-            "identifier": "lcky-31",
+            "identifier": "lcky-32",
             "name": "🖤 Comédia (Claude)",
             "system_prompt": false,
             "marker": false,
@@ -428,7 +441,7 @@
             "forbid_overrides": false
         },
         {
-            "identifier": "lcky-32",
+            "identifier": "lcky-33",
             "name": "🖤 Comédia (GLM)",
             "system_prompt": false,
             "marker": false,
@@ -441,7 +454,7 @@
             "forbid_overrides": false
         },
         {
-            "identifier": "lcky-33",
+            "identifier": "lcky-34",
             "name": "🖤 Fofo (Claude)",
             "system_prompt": false,
             "marker": false,
@@ -454,7 +467,7 @@
             "forbid_overrides": false
         },
         {
-            "identifier": "lcky-34",
+            "identifier": "lcky-35",
             "name": "🖤 Fofo (GLM)",
             "system_prompt": false,
             "marker": false,
@@ -467,12 +480,12 @@
             "forbid_overrides": false
         },
         {
-            "identifier": "lcky-35",
+            "identifier": "lcky-36",
             "name": "🃏 Moodboard",
             "system_prompt": false,
             "marker": false,
             "role": "system",
-            "content": "Start every reply with this card, then a blank line, then the narration. It shows {{char}}'s state right now, from {{char}}'s point of view. Replace each [field] with short, specific text in the language of the chat. Keep the HTML exactly as it is, without blank lines inside it and without code fences. Use single quotes inside the text. Add one \"person\" line for each character present. For {{user}}, write only what {{char}} sees or believes.\n\n<div class=\"mpmood\" style=\"max-width:560px;background:#0b0b0d;color:#e6dfe2;border:1px solid #33262c;border-radius:14px;padding:12px 14px;margin:0 0 12px 0;\">\n<details open>\n<summary style=\"cursor:pointer;font-weight:600;\">{{char}} · <span style=\"font-weight:400;font-size:13px;color:#a08d95;\">[date] · [time] · [place]</span></summary>\n<div style=\"font-size:13px;color:#a08d95;margin-top:8px;\">[weather] · [mood in a few words]</div>\n<div style=\"border-left:3px solid #f48fb8;padding:4px 10px;margin-top:10px;\"><div style=\"font-size:12px;color:#a08d95;\">Thinking</div><i>[2 or 3 short sentences, first person]</i></div>\n<div style=\"border-left:3px solid #8f6a78;padding:4px 10px;margin-top:10px;\"><div style=\"font-size:12px;color:#a08d95;\">Plans to</div>[next concrete step]</div>\n<div style=\"border-left:3px solid #5a4a51;padding:4px 10px;margin-top:10px;\"><div style=\"font-size:12px;color:#a08d95;\">In the scene</div>\n<div><b>[person]</b> · [what they are to {{char}}] · [what {{char}} wants from them]</div>\n</div>\n</details>\n</div>",
+            "content": "Start every reply with this card, then a blank line, then the narration. It shows {{char}}'s state right now, from {{char}}'s point of view. Replace each [field] with short, specific text in English. Keep the HTML exactly as it is, without blank lines inside it and without code fences. Use single quotes inside the text. Add one \"person\" line for each character present. For {{user}}, write only what {{char}} sees or believes.\n\n<div class=\"mpmood\" style=\"max-width:560px;background:#0b0b0d;color:#e6dfe2;border:1px solid #33262c;border-radius:14px;padding:12px 14px;margin:0 0 12px 0;\">\n<details open>\n<summary style=\"cursor:pointer;font-weight:600;\">{{char}} · <span style=\"font-weight:400;font-size:13px;color:#a08d95;\">[date] · [time] · [place]</span></summary>\n<div style=\"font-size:13px;color:#a08d95;margin-top:8px;\">[weather] · [mood in a few words]</div>\n<div style=\"border-left:3px solid #f48fb8;padding:4px 10px;margin-top:10px;\"><div style=\"font-size:12px;color:#a08d95;\">Thinking</div><i>[2 or 3 short sentences, first person]</i></div>\n<div style=\"border-left:3px solid #8f6a78;padding:4px 10px;margin-top:10px;\"><div style=\"font-size:12px;color:#a08d95;\">Plans to</div>[next concrete step]</div>\n<div style=\"border-left:3px solid #5a4a51;padding:4px 10px;margin-top:10px;\"><div style=\"font-size:12px;color:#a08d95;\">In the scene</div>\n<div><b>[person]</b> · [what they are to {{char}}] · [what {{char}} wants from them]</div>\n</div>\n</details>\n</div>",
             "injection_position": 0,
             "injection_depth": 4,
             "injection_order": 100,
@@ -488,7 +501,7 @@
             "content": ""
         },
         {
-            "identifier": "lcky-36",
+            "identifier": "lcky-37",
             "name": "· mundo",
             "system_prompt": false,
             "marker": false,
@@ -513,7 +526,7 @@
             "marker": true
         },
         {
-            "identifier": "lcky-37",
+            "identifier": "lcky-38",
             "name": "· personagem",
             "system_prompt": false,
             "marker": false,
@@ -544,7 +557,7 @@
             "marker": true
         },
         {
-            "identifier": "lcky-38",
+            "identifier": "lcky-39",
             "name": "· persona",
             "system_prompt": false,
             "marker": false,
@@ -563,7 +576,7 @@
             "marker": true
         },
         {
-            "identifier": "lcky-39",
+            "identifier": "lcky-40",
             "name": "· cena",
             "system_prompt": false,
             "marker": false,
@@ -582,7 +595,7 @@
             "marker": true
         },
         {
-            "identifier": "lcky-40",
+            "identifier": "lcky-41",
             "name": "· história",
             "system_prompt": false,
             "marker": false,
@@ -609,7 +622,7 @@
             "content": ""
         },
         {
-            "identifier": "lcky-41",
+            "identifier": "lcky-42",
             "name": "━━ TAMANHO: ligue só UM ━━",
             "system_prompt": false,
             "marker": false,
@@ -622,7 +635,7 @@
             "forbid_overrides": false
         },
         {
-            "identifier": "lcky-42",
+            "identifier": "lcky-43",
             "name": "📏 Curta",
             "system_prompt": false,
             "marker": false,
@@ -635,7 +648,7 @@
             "forbid_overrides": false
         },
         {
-            "identifier": "lcky-43",
+            "identifier": "lcky-44",
             "name": "📏 Média",
             "system_prompt": false,
             "marker": false,
@@ -648,7 +661,7 @@
             "forbid_overrides": false
         },
         {
-            "identifier": "lcky-44",
+            "identifier": "lcky-45",
             "name": "📏 Longa",
             "system_prompt": false,
             "marker": false,
@@ -661,7 +674,7 @@
             "forbid_overrides": false
         },
         {
-            "identifier": "lcky-45",
+            "identifier": "lcky-46",
             "name": "📏 O personagem decide",
             "system_prompt": false,
             "marker": false,
@@ -674,7 +687,7 @@
             "forbid_overrides": false
         },
         {
-            "identifier": "lcky-46",
+            "identifier": "lcky-47",
             "name": "🎲 Varia começo e fim",
             "system_prompt": false,
             "marker": false,
@@ -687,7 +700,7 @@
             "forbid_overrides": false
         },
         {
-            "identifier": "lcky-47",
+            "identifier": "lcky-48",
             "name": "🔵 GLM · lembrete (só com GLM)",
             "system_prompt": false,
             "marker": false,
@@ -734,7 +747,7 @@
                 },
                 {
                     "identifier": "lcky-4",
-                    "enabled": true
+                    "enabled": false
                 },
                 {
                     "identifier": "lcky-5",
@@ -742,7 +755,7 @@
                 },
                 {
                     "identifier": "lcky-6",
-                    "enabled": false
+                    "enabled": true
                 },
                 {
                     "identifier": "lcky-7",
@@ -770,7 +783,7 @@
                 },
                 {
                     "identifier": "lcky-13",
-                    "enabled": true
+                    "enabled": false
                 },
                 {
                     "identifier": "lcky-14",
@@ -778,35 +791,35 @@
                 },
                 {
                     "identifier": "lcky-15",
-                    "enabled": false
+                    "enabled": true
                 },
                 {
                     "identifier": "lcky-16",
-                    "enabled": true
+                    "enabled": false
                 },
                 {
                     "identifier": "lcky-17",
-                    "enabled": false
+                    "enabled": true
                 },
                 {
                     "identifier": "lcky-18",
-                    "enabled": true
+                    "enabled": false
                 },
                 {
                     "identifier": "lcky-19",
-                    "enabled": false
+                    "enabled": true
                 },
                 {
                     "identifier": "lcky-20",
-                    "enabled": true
-                },
-                {
-                    "identifier": "lcky-21",
                     "enabled": false
                 },
                 {
-                    "identifier": "lcky-22",
+                    "identifier": "lcky-21",
                     "enabled": true
+                },
+                {
+                    "identifier": "lcky-22",
+                    "enabled": false
                 },
                 {
                     "identifier": "lcky-23",
@@ -814,15 +827,15 @@
                 },
                 {
                     "identifier": "lcky-24",
-                    "enabled": false
-                },
-                {
-                    "identifier": "lcky-25",
                     "enabled": true
                 },
                 {
-                    "identifier": "lcky-26",
+                    "identifier": "lcky-25",
                     "enabled": false
+                },
+                {
+                    "identifier": "lcky-26",
+                    "enabled": true
                 },
                 {
                     "identifier": "lcky-27",
@@ -861,11 +874,15 @@
                     "enabled": false
                 },
                 {
+                    "identifier": "lcky-36",
+                    "enabled": false
+                },
+                {
                     "identifier": "main",
                     "enabled": true
                 },
                 {
-                    "identifier": "lcky-36",
+                    "identifier": "lcky-37",
                     "enabled": true
                 },
                 {
@@ -877,7 +894,7 @@
                     "enabled": true
                 },
                 {
-                    "identifier": "lcky-37",
+                    "identifier": "lcky-38",
                     "enabled": true
                 },
                 {
@@ -893,7 +910,7 @@
                     "enabled": true
                 },
                 {
-                    "identifier": "lcky-38",
+                    "identifier": "lcky-39",
                     "enabled": true
                 },
                 {
@@ -901,7 +918,7 @@
                     "enabled": true
                 },
                 {
-                    "identifier": "lcky-39",
+                    "identifier": "lcky-40",
                     "enabled": true
                 },
                 {
@@ -909,7 +926,7 @@
                     "enabled": true
                 },
                 {
-                    "identifier": "lcky-40",
+                    "identifier": "lcky-41",
                     "enabled": true
                 },
                 {
@@ -921,12 +938,8 @@
                     "enabled": true
                 },
                 {
-                    "identifier": "lcky-41",
-                    "enabled": true
-                },
-                {
                     "identifier": "lcky-42",
-                    "enabled": false
+                    "enabled": true
                 },
                 {
                     "identifier": "lcky-43",
@@ -938,7 +951,7 @@
                 },
                 {
                     "identifier": "lcky-45",
-                    "enabled": true
+                    "enabled": false
                 },
                 {
                     "identifier": "lcky-46",
@@ -946,6 +959,10 @@
                 },
                 {
                     "identifier": "lcky-47",
+                    "enabled": true
+                },
+                {
+                    "identifier": "lcky-48",
                     "enabled": false
                 },
                 {
