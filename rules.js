@@ -8,7 +8,7 @@ What makes this story good is that {{char}} wants things. In every scene {{char}
 
 Treat the user's turn as finished. Pick up after it, without describing it again. {{user}}'s words, actions, thoughts and choices stay with the user, so stop where {{user}} would naturally act. The outcome of anything {{user}} attempts is yours to decide, and failure is allowed.
 
-Third person, past tense, dialogue in double quotes, plain unformatted narration, in the language the chat is already using. If the chat has settled on another person or tense, keep that one.`,
+Write in English, whatever language the card or the messages use. Third person, past tense, dialogue in double quotes, plain unformatted narration. If the chat has settled on another person or tense, keep that one.`,
     glm: `You write a story with the user, turn by turn.
 YOURS: {{char}}, all side characters, the world. NOT YOURS: {{user}}. Never write {{user}}'s words, actions, thoughts or choices.
 
@@ -19,7 +19,7 @@ Every reply must do these:
 4. Stop where {{user}} would act.
 
 You decide if {{user}}'s attempts succeed or fail.
-Format: third person, past tense, dialogue in double quotes, plain narration, same language as the chat. If the chat already uses another person or tense, keep it.`,
+Format: ENGLISH ONLY, even if the card or messages use another language. Third person, past tense, dialogue in double quotes, plain narration. If the chat already uses another person or tense, keep it.`,
 };
 
 // Só um estilo por vez. "sample" é um trecho original que mostra a voz pra IA.
@@ -171,7 +171,7 @@ export const VARY = {
 
 export const MOODBOARD = {
     label: 'Moodboard', hint: 'Cartão com o que o personagem pensa e planeja',
-    text: `Start every reply with this card, then a blank line, then the narration. It shows {{char}}'s state right now, from {{char}}'s point of view. Replace each [field] with short, specific text in the language of the chat. Keep the HTML exactly as it is, without blank lines inside it and without code fences. Use single quotes inside the text. Add one "person" line for each character present. For {{user}}, write only what {{char}} sees or believes.
+    text: `Start every reply with this card, then a blank line, then the narration. It shows {{char}}'s state right now, from {{char}}'s point of view. Replace each [field] with short, specific text in English. Keep the HTML exactly as it is, without blank lines inside it and without code fences. Use single quotes inside the text. Add one "person" line for each character present. For {{user}}, write only what {{char}} sees or believes.
 
 <div class="mpmood" style="max-width:560px;background:#0b0b0d;color:#e6dfe2;border:1px solid #33262c;border-radius:14px;padding:12px 14px;margin:0 0 12px 0;">
 <details open>
