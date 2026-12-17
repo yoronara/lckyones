@@ -18,7 +18,7 @@ function settings() {
     return s;
 }
 
-function mainText(s) {
+function mainText(s, raw) {
     const m = s.model;
     const pick = (set, on) => Object.keys(set).filter(k => on[k]).map(k => set[k][m]);
     const writing = pick(WRITING, s.writing);
@@ -28,14 +28,16 @@ function mainText(s) {
     if (writing.length) out.push(`# Writing${gap}${writing.join(gap)}`);
     if (moods.length) out.push(`# Tone of this story${gap}${moods.join(gap)}`);
     if (s.moodboard) out.push(`# Card\n${MOODBOARD.text}`);
-    return ctx().substituteParams(out.join('\n\n'));
+    const text = out.join('\n\n');
+    return raw ? text : ctx().substituteParams(text);
 }
 
-function endText(s) {
+function endText(s, raw) {
     const out = [LENGTHS[s.length].text];
     if (s.moodboard) out[0] += ' The card at the top does not count.';
     if (s.model === 'glm') out.push(GLM_REMINDER);
-    return ctx().substituteParams(`[${out.join(' ')}]`);
+    const text = `[${out.join(' ')}]`;
+    return raw ? text : ctx().substituteParams(text);
 }
 
 // Moodboards antigos saem do que vai pra IA (só o último fica). O chat salvo não muda.
@@ -98,7 +100,7 @@ function paint() {
         b.setAttribute('aria-pressed', String(b.dataset.value ? v === b.dataset.value : !!v));
     });
     const pre = box.querySelector('.mp-pre');
-    if (!pre.hidden) pre.textContent = `NO COMEÇO DO PROMPT\n\n${mainText(s)}\n\n\nANTES DA SUA ÚLTIMA MENSAGEM\n\n${endText(s)}`;
+    if (!pre.hidden) pre.textContent = `NO COMEÇO DO PROMPT\n\n${mainText(s, true)}\n\n\nANTES DA SUA ÚLTIMA MENSAGEM\n\n${endText(s, true)}`;
 }
 function onClick(e) {
     if (e.target === box || e.target.closest('.mp-x')) return box.close();
