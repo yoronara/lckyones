@@ -649,7 +649,7 @@
         },
         {
             "identifier": "lcky-44",
-            "name": "━━ TAMANHO: ligue só UM ━━",
+            "name": "━━ TAMANHO (opcional, tudo desligado) ━━",
             "system_prompt": false,
             "marker": false,
             "role": "system",
@@ -985,7 +985,7 @@
                 },
                 {
                     "identifier": "lcky-47",
-                    "enabled": true
+                    "enabled": false
                 },
                 {
                     "identifier": "lcky-48",
