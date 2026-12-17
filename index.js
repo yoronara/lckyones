@@ -89,11 +89,9 @@ function onPrompt(data) {
     if (!use) { put(chat, START, ''); put(chat, END, ''); return; }
     dropOldMoodboards(chat, s.moodboard);
     const end = endText(s, false, s.vary && kind !== 'continue' ? varyText(chat) : '');
-    if (!put(chat, END, end)) {
-        const last = chat.findLastIndex(m => m.role === 'user');
-        chat.splice(last < 0 ? chat.length : last, 0, { role: 'system', content: end });
-    }
-    if (!put(chat, START, mainText(s))) chat.unshift({ role: 'system', content: mainText(s) });
+    // Só age no preset antigo (com as marcas). O preset novo já traz tudo.
+    put(chat, END, end);
+    put(chat, START, mainText(s));
 }
 
 /* ---------- tela ---------- */
