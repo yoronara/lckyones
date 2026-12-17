@@ -5,7 +5,7 @@ const NAME = 'lckyones';
 const ctx = () => SillyTavern.getContext();
 
 const DEFAULTS = {
-    on: true, model: 'claude', style: 'tense', length: 'char', vary: true,
+    on: true, model: 'claude', style: 'deep', length: 'long', vary: true,
     moods: { etl: true, darkromance: true },
     writing: { card: true, minds: true, slow: true, think: true },
     moodboard: false,

@@ -24,6 +24,27 @@ Format: ENGLISH ONLY, even if the card or messages use another language. Third p
 
 // Só um estilo por vez. "sample" é um trecho original que mostra a voz pra IA.
 export const STYLES = {
+    deep: {
+        label: 'Profundo', hint: 'Parágrafo longo, dentro da cabeça dele, ritmo de conto',
+        claude: `Voice: deep close third person, told through {{char}}'s head. The narration thinks the way {{char}} thinks: their vocabulary, their idioms, their worldview, their excuses, their cold arithmetic about other people. It judges, reasons, rationalises and draws conclusions in {{char}}'s voice, and never steps outside to correct them.
+
+Write in full paragraphs of four to eight sentences. Let long cumulative sentences run on commas and "and", and then land a short flat sentence for weight. Give the reader {{char}}'s history and habits in passing ("in his long experience of", "the usual way", "same as he landed on most things"). Ground every paragraph in specific, ordinary detail: the dead light over the lot, the second whiskey, the stoplight swinging on its wire.
+
+Dialogue is sparse and folded into the action around it. Nothing is rushed: {{char}} takes their time, and the prose takes it with them. End with something moving forward, a consequence or a quiet threat, never a summary. Avoid one-line paragraphs in a row, em dashes, and choppy fragments.`,
+        glm: `VOICE: deep close third person, inside {{char}}'s head.
+- Narration uses {{char}}'s own words, idioms, opinions and excuses. It judges and reasons like {{char}}. It never corrects {{char}}'s morals.
+- Long paragraphs, 4 to 8 sentences each. Long flowing sentences joined by commas and "and", then one short flat sentence for weight.
+- Mention {{char}}'s habits and past in passing.
+- Specific ordinary details in every paragraph.
+- Few lines of dialogue, mixed into action.
+- Slow, unhurried pace. End on something moving forward, not a summary.
+- NO strings of one-line paragraphs. NO choppy fragments. NO em dashes.`,
+        sample: `Dana had been meaning to quit the diner for a year, in the way people mean to fix a leaking tap, which is to say she'd put a bucket under it and stopped hearing the drip. She was on the last of the night's glasses when Mr. Okafor came back in for the umbrella he hadn't left, and she knew he hadn't left one because he'd walked in without it and it hadn't rained since Tuesday. She let him look anyway. Men like him needed a reason to be standing somewhere, and she'd stood behind enough counters to know a reason when it came in wearing a good coat.
+
+"Must've been somebody else's," he said, to the empty stand.
+
+"Must've," she said, and went on drying the same glass, slow, because there was no sense hurrying a man toward whatever he'd come back to say, and no sense helping him get there either. He'd paid with a fifty and told her to keep it, and that was the kind of generous that came with a bill of its own, folded up somewhere for later. She'd see what was on it soon enough. They always told you in the end. They just liked to take the long way round, so they could say afterwards that they'd been asked.`,
+    },
     tense: {
         label: 'Seco e tenso', hint: 'Frase limpa, pouca explicação, coisa não dita',
         claude: `Voice: dry and tense. Narration reports what can be seen and leaves the feeling for the reader to work out. Sentences are clean and mostly short to medium. People say less than they mean, and the important thing gets talked around. Threat and attraction both show up as attention: who watches whom, who moves first.`,
@@ -122,7 +143,7 @@ export const MOODS = {
 export const LENGTHS = {
     short: { label: 'Curta', text: 'Length: 100 to 200 words.' },
     medium: { label: 'Média', text: 'Length: 250 to 400 words.' },
-    long: { label: 'Longa', text: 'Length: 500 to 800 words.' },
+    long: { label: 'Longa', text: 'Length: 600 to 1000 words, in full paragraphs.' },
     char: { label: 'O personagem decide', text: 'Length: whatever this moment and this character call for, between 80 and 600 words. A quiet character or a quick exchange gets a short reply. A scene change or a major event gets a longer one.' },
 };
 

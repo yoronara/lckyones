@@ -91,6 +91,32 @@
         },
         {
             "identifier": "lcky-6",
+            "name": "✍️ Profundo (Claude)",
+            "system_prompt": false,
+            "marker": false,
+            "role": "system",
+            "content": "# Voice\nVoice: deep close third person, told through {{char}}'s head. The narration thinks the way {{char}} thinks: their vocabulary, their idioms, their worldview, their excuses, their cold arithmetic about other people. It judges, reasons, rationalises and draws conclusions in {{char}}'s voice, and never steps outside to correct them.\n\nWrite in full paragraphs of four to eight sentences. Let long cumulative sentences run on commas and \"and\", and then land a short flat sentence for weight. Give the reader {{char}}'s history and habits in passing (\"in his long experience of\", \"the usual way\", \"same as he landed on most things\"). Ground every paragraph in specific, ordinary detail: the dead light over the lot, the second whiskey, the stoplight swinging on its wire.\n\nDialogue is sparse and folded into the action around it. Nothing is rushed: {{char}} takes their time, and the prose takes it with them. End with something moving forward, a consequence or a quiet threat, never a summary. Avoid one-line paragraphs in a row, em dashes, and choppy fragments.\n\nA sample of the voice, with unrelated people. Match how it sounds and reuse nothing from it:\n<voice_sample>\nDana had been meaning to quit the diner for a year, in the way people mean to fix a leaking tap, which is to say she'd put a bucket under it and stopped hearing the drip. She was on the last of the night's glasses when Mr. Okafor came back in for the umbrella he hadn't left, and she knew he hadn't left one because he'd walked in without it and it hadn't rained since Tuesday. She let him look anyway. Men like him needed a reason to be standing somewhere, and she'd stood behind enough counters to know a reason when it came in wearing a good coat.\n\n\"Must've been somebody else's,\" he said, to the empty stand.\n\n\"Must've,\" she said, and went on drying the same glass, slow, because there was no sense hurrying a man toward whatever he'd come back to say, and no sense helping him get there either. He'd paid with a fifty and told her to keep it, and that was the kind of generous that came with a bill of its own, folded up somewhere for later. She'd see what was on it soon enough. They always told you in the end. They just liked to take the long way round, so they could say afterwards that they'd been asked.\n</voice_sample>",
+            "injection_position": 0,
+            "injection_depth": 4,
+            "injection_order": 100,
+            "injection_trigger": [],
+            "forbid_overrides": false
+        },
+        {
+            "identifier": "lcky-7",
+            "name": "✍️ Profundo (GLM)",
+            "system_prompt": false,
+            "marker": false,
+            "role": "system",
+            "content": "# Voice\nVOICE: deep close third person, inside {{char}}'s head.\n- Narration uses {{char}}'s own words, idioms, opinions and excuses. It judges and reasons like {{char}}. It never corrects {{char}}'s morals.\n- Long paragraphs, 4 to 8 sentences each. Long flowing sentences joined by commas and \"and\", then one short flat sentence for weight.\n- Mention {{char}}'s habits and past in passing.\n- Specific ordinary details in every paragraph.\n- Few lines of dialogue, mixed into action.\n- Slow, unhurried pace. End on something moving forward, not a summary.\n- NO strings of one-line paragraphs. NO choppy fragments. NO em dashes.\n\nA sample of the voice, with unrelated people. Match how it sounds and reuse nothing from it:\n<voice_sample>\nDana had been meaning to quit the diner for a year, in the way people mean to fix a leaking tap, which is to say she'd put a bucket under it and stopped hearing the drip. She was on the last of the night's glasses when Mr. Okafor came back in for the umbrella he hadn't left, and she knew he hadn't left one because he'd walked in without it and it hadn't rained since Tuesday. She let him look anyway. Men like him needed a reason to be standing somewhere, and she'd stood behind enough counters to know a reason when it came in wearing a good coat.\n\n\"Must've been somebody else's,\" he said, to the empty stand.\n\n\"Must've,\" she said, and went on drying the same glass, slow, because there was no sense hurrying a man toward whatever he'd come back to say, and no sense helping him get there either. He'd paid with a fifty and told her to keep it, and that was the kind of generous that came with a bill of its own, folded up somewhere for later. She'd see what was on it soon enough. They always told you in the end. They just liked to take the long way round, so they could say afterwards that they'd been asked.\n</voice_sample>",
+            "injection_position": 0,
+            "injection_depth": 4,
+            "injection_order": 100,
+            "injection_trigger": [],
+            "forbid_overrides": false
+        },
+        {
+            "identifier": "lcky-8",
             "name": "✍️ Seco e tenso (Claude)",
             "system_prompt": false,
             "marker": false,
@@ -103,7 +129,7 @@
             "forbid_overrides": false
         },
         {
-            "identifier": "lcky-7",
+            "identifier": "lcky-9",
             "name": "✍️ Seco e tenso (GLM)",
             "system_prompt": false,
             "marker": false,
@@ -116,7 +142,7 @@
             "forbid_overrides": false
         },
         {
-            "identifier": "lcky-8",
+            "identifier": "lcky-10",
             "name": "✍️ Cru (Claude)",
             "system_prompt": false,
             "marker": false,
@@ -129,7 +155,7 @@
             "forbid_overrides": false
         },
         {
-            "identifier": "lcky-9",
+            "identifier": "lcky-11",
             "name": "✍️ Cru (GLM)",
             "system_prompt": false,
             "marker": false,
@@ -142,7 +168,7 @@
             "forbid_overrides": false
         },
         {
-            "identifier": "lcky-10",
+            "identifier": "lcky-12",
             "name": "✍️ Caótico (Claude)",
             "system_prompt": false,
             "marker": false,
@@ -155,7 +181,7 @@
             "forbid_overrides": false
         },
         {
-            "identifier": "lcky-11",
+            "identifier": "lcky-13",
             "name": "✍️ Caótico (GLM)",
             "system_prompt": false,
             "marker": false,
@@ -168,7 +194,7 @@
             "forbid_overrides": false
         },
         {
-            "identifier": "lcky-12",
+            "identifier": "lcky-14",
             "name": "✍️ Íntimo (Claude)",
             "system_prompt": false,
             "marker": false,
@@ -181,7 +207,7 @@
             "forbid_overrides": false
         },
         {
-            "identifier": "lcky-13",
+            "identifier": "lcky-15",
             "name": "✍️ Íntimo (GLM)",
             "system_prompt": false,
             "marker": false,
@@ -194,7 +220,7 @@
             "forbid_overrides": false
         },
         {
-            "identifier": "lcky-14",
+            "identifier": "lcky-16",
             "name": "━━ PERSONAGEM E RITMO ━━",
             "system_prompt": false,
             "marker": false,
@@ -207,7 +233,7 @@
             "forbid_overrides": false
         },
         {
-            "identifier": "lcky-15",
+            "identifier": "lcky-17",
             "name": "🎭 Fiel à ficha (Claude)",
             "system_prompt": false,
             "marker": false,
@@ -220,7 +246,7 @@
             "forbid_overrides": false
         },
         {
-            "identifier": "lcky-16",
+            "identifier": "lcky-18",
             "name": "🎭 Fiel à ficha (GLM)",
             "system_prompt": false,
             "marker": false,
@@ -233,7 +259,7 @@
             "forbid_overrides": false
         },
         {
-            "identifier": "lcky-17",
+            "identifier": "lcky-19",
             "name": "🎭 Ninguém lê pensamento (Claude)",
             "system_prompt": false,
             "marker": false,
@@ -246,7 +272,7 @@
             "forbid_overrides": false
         },
         {
-            "identifier": "lcky-18",
+            "identifier": "lcky-20",
             "name": "🎭 Ninguém lê pensamento (GLM)",
             "system_prompt": false,
             "marker": false,
@@ -259,7 +285,7 @@
             "forbid_overrides": false
         },
         {
-            "identifier": "lcky-19",
+            "identifier": "lcky-21",
             "name": "🎭 Ritmo lento (Claude)",
             "system_prompt": false,
             "marker": false,
@@ -272,7 +298,7 @@
             "forbid_overrides": false
         },
         {
-            "identifier": "lcky-20",
+            "identifier": "lcky-22",
             "name": "🎭 Ritmo lento (GLM)",
             "system_prompt": false,
             "marker": false,
@@ -285,7 +311,7 @@
             "forbid_overrides": false
         },
         {
-            "identifier": "lcky-21",
+            "identifier": "lcky-23",
             "name": "🎭 Pensa antes de escrever (Claude)",
             "system_prompt": false,
             "marker": false,
@@ -298,7 +324,7 @@
             "forbid_overrides": false
         },
         {
-            "identifier": "lcky-22",
+            "identifier": "lcky-24",
             "name": "🎭 Pensa antes de escrever (GLM)",
             "system_prompt": false,
             "marker": false,
@@ -311,7 +337,7 @@
             "forbid_overrides": false
         },
         {
-            "identifier": "lcky-23",
+            "identifier": "lcky-25",
             "name": "━━ CLIMA: ligue quantos quiser ━━",
             "system_prompt": false,
             "marker": false,
@@ -324,7 +350,7 @@
             "forbid_overrides": false
         },
         {
-            "identifier": "lcky-24",
+            "identifier": "lcky-26",
             "name": "🖤 Enemies to lovers (Claude)",
             "system_prompt": false,
             "marker": false,
@@ -337,7 +363,7 @@
             "forbid_overrides": false
         },
         {
-            "identifier": "lcky-25",
+            "identifier": "lcky-27",
             "name": "🖤 Enemies to lovers (GLM)",
             "system_prompt": false,
             "marker": false,
@@ -350,7 +376,7 @@
             "forbid_overrides": false
         },
         {
-            "identifier": "lcky-26",
+            "identifier": "lcky-28",
             "name": "🖤 Dark romance (Claude)",
             "system_prompt": false,
             "marker": false,
@@ -363,7 +389,7 @@
             "forbid_overrides": false
         },
         {
-            "identifier": "lcky-27",
+            "identifier": "lcky-29",
             "name": "🖤 Dark romance (GLM)",
             "system_prompt": false,
             "marker": false,
@@ -376,7 +402,7 @@
             "forbid_overrides": false
         },
         {
-            "identifier": "lcky-28",
+            "identifier": "lcky-30",
             "name": "🖤 Dead dove (Claude)",
             "system_prompt": false,
             "marker": false,
@@ -389,7 +415,7 @@
             "forbid_overrides": false
         },
         {
-            "identifier": "lcky-29",
+            "identifier": "lcky-31",
             "name": "🖤 Dead dove (GLM)",
             "system_prompt": false,
             "marker": false,
@@ -402,7 +428,7 @@
             "forbid_overrides": false
         },
         {
-            "identifier": "lcky-30",
+            "identifier": "lcky-32",
             "name": "🖤 Angst (Claude)",
             "system_prompt": false,
             "marker": false,
@@ -415,7 +441,7 @@
             "forbid_overrides": false
         },
         {
-            "identifier": "lcky-31",
+            "identifier": "lcky-33",
             "name": "🖤 Angst (GLM)",
             "system_prompt": false,
             "marker": false,
@@ -428,7 +454,7 @@
             "forbid_overrides": false
         },
         {
-            "identifier": "lcky-32",
+            "identifier": "lcky-34",
             "name": "🖤 Comédia (Claude)",
             "system_prompt": false,
             "marker": false,
@@ -441,7 +467,7 @@
             "forbid_overrides": false
         },
         {
-            "identifier": "lcky-33",
+            "identifier": "lcky-35",
             "name": "🖤 Comédia (GLM)",
             "system_prompt": false,
             "marker": false,
@@ -454,7 +480,7 @@
             "forbid_overrides": false
         },
         {
-            "identifier": "lcky-34",
+            "identifier": "lcky-36",
             "name": "🖤 Fofo (Claude)",
             "system_prompt": false,
             "marker": false,
@@ -467,7 +493,7 @@
             "forbid_overrides": false
         },
         {
-            "identifier": "lcky-35",
+            "identifier": "lcky-37",
             "name": "🖤 Fofo (GLM)",
             "system_prompt": false,
             "marker": false,
@@ -480,7 +506,7 @@
             "forbid_overrides": false
         },
         {
-            "identifier": "lcky-36",
+            "identifier": "lcky-38",
             "name": "🃏 Moodboard",
             "system_prompt": false,
             "marker": false,
@@ -501,7 +527,7 @@
             "content": ""
         },
         {
-            "identifier": "lcky-37",
+            "identifier": "lcky-39",
             "name": "· mundo",
             "system_prompt": false,
             "marker": false,
@@ -526,7 +552,7 @@
             "marker": true
         },
         {
-            "identifier": "lcky-38",
+            "identifier": "lcky-40",
             "name": "· personagem",
             "system_prompt": false,
             "marker": false,
@@ -557,7 +583,7 @@
             "marker": true
         },
         {
-            "identifier": "lcky-39",
+            "identifier": "lcky-41",
             "name": "· persona",
             "system_prompt": false,
             "marker": false,
@@ -576,7 +602,7 @@
             "marker": true
         },
         {
-            "identifier": "lcky-40",
+            "identifier": "lcky-42",
             "name": "· cena",
             "system_prompt": false,
             "marker": false,
@@ -595,7 +621,7 @@
             "marker": true
         },
         {
-            "identifier": "lcky-41",
+            "identifier": "lcky-43",
             "name": "· história",
             "system_prompt": false,
             "marker": false,
@@ -622,7 +648,7 @@
             "content": ""
         },
         {
-            "identifier": "lcky-42",
+            "identifier": "lcky-44",
             "name": "━━ TAMANHO: ligue só UM ━━",
             "system_prompt": false,
             "marker": false,
@@ -635,7 +661,7 @@
             "forbid_overrides": false
         },
         {
-            "identifier": "lcky-43",
+            "identifier": "lcky-45",
             "name": "📏 Curta",
             "system_prompt": false,
             "marker": false,
@@ -648,7 +674,7 @@
             "forbid_overrides": false
         },
         {
-            "identifier": "lcky-44",
+            "identifier": "lcky-46",
             "name": "📏 Média",
             "system_prompt": false,
             "marker": false,
@@ -661,12 +687,12 @@
             "forbid_overrides": false
         },
         {
-            "identifier": "lcky-45",
+            "identifier": "lcky-47",
             "name": "📏 Longa",
             "system_prompt": false,
             "marker": false,
             "role": "system",
-            "content": "[Length: 500 to 800 words.]",
+            "content": "[Length: 600 to 1000 words, in full paragraphs.]",
             "injection_position": 1,
             "injection_depth": 1,
             "injection_order": 100,
@@ -674,7 +700,7 @@
             "forbid_overrides": false
         },
         {
-            "identifier": "lcky-46",
+            "identifier": "lcky-48",
             "name": "📏 O personagem decide",
             "system_prompt": false,
             "marker": false,
@@ -687,7 +713,7 @@
             "forbid_overrides": false
         },
         {
-            "identifier": "lcky-47",
+            "identifier": "lcky-49",
             "name": "🎲 Varia começo e fim",
             "system_prompt": false,
             "marker": false,
@@ -700,7 +726,7 @@
             "forbid_overrides": false
         },
         {
-            "identifier": "lcky-48",
+            "identifier": "lcky-50",
             "name": "🔵 GLM · lembrete (só com GLM)",
             "system_prompt": false,
             "marker": false,
@@ -787,15 +813,15 @@
                 },
                 {
                     "identifier": "lcky-14",
-                    "enabled": true
+                    "enabled": false
                 },
                 {
                     "identifier": "lcky-15",
-                    "enabled": true
+                    "enabled": false
                 },
                 {
                     "identifier": "lcky-16",
-                    "enabled": false
+                    "enabled": true
                 },
                 {
                     "identifier": "lcky-17",
@@ -827,11 +853,11 @@
                 },
                 {
                     "identifier": "lcky-24",
-                    "enabled": true
+                    "enabled": false
                 },
                 {
                     "identifier": "lcky-25",
-                    "enabled": false
+                    "enabled": true
                 },
                 {
                     "identifier": "lcky-26",
@@ -843,7 +869,7 @@
                 },
                 {
                     "identifier": "lcky-28",
-                    "enabled": false
+                    "enabled": true
                 },
                 {
                     "identifier": "lcky-29",
@@ -878,11 +904,19 @@
                     "enabled": false
                 },
                 {
+                    "identifier": "lcky-37",
+                    "enabled": false
+                },
+                {
+                    "identifier": "lcky-38",
+                    "enabled": false
+                },
+                {
                     "identifier": "main",
                     "enabled": true
                 },
                 {
-                    "identifier": "lcky-37",
+                    "identifier": "lcky-39",
                     "enabled": true
                 },
                 {
@@ -894,7 +928,7 @@
                     "enabled": true
                 },
                 {
-                    "identifier": "lcky-38",
+                    "identifier": "lcky-40",
                     "enabled": true
                 },
                 {
@@ -910,7 +944,7 @@
                     "enabled": true
                 },
                 {
-                    "identifier": "lcky-39",
+                    "identifier": "lcky-41",
                     "enabled": true
                 },
                 {
@@ -918,7 +952,7 @@
                     "enabled": true
                 },
                 {
-                    "identifier": "lcky-40",
+                    "identifier": "lcky-42",
                     "enabled": true
                 },
                 {
@@ -926,7 +960,7 @@
                     "enabled": true
                 },
                 {
-                    "identifier": "lcky-41",
+                    "identifier": "lcky-43",
                     "enabled": true
                 },
                 {
@@ -938,16 +972,8 @@
                     "enabled": true
                 },
                 {
-                    "identifier": "lcky-42",
-                    "enabled": true
-                },
-                {
-                    "identifier": "lcky-43",
-                    "enabled": false
-                },
-                {
                     "identifier": "lcky-44",
-                    "enabled": false
+                    "enabled": true
                 },
                 {
                     "identifier": "lcky-45",
@@ -955,7 +981,7 @@
                 },
                 {
                     "identifier": "lcky-46",
-                    "enabled": true
+                    "enabled": false
                 },
                 {
                     "identifier": "lcky-47",
@@ -963,6 +989,14 @@
                 },
                 {
                     "identifier": "lcky-48",
+                    "enabled": false
+                },
+                {
+                    "identifier": "lcky-49",
+                    "enabled": true
+                },
+                {
+                    "identifier": "lcky-50",
                     "enabled": false
                 },
                 {
