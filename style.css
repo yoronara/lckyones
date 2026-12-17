@@ -24,6 +24,8 @@
 #mp_box [aria-pressed=true]>.mp-sw::before{background:#2b0a19;transform:translateX(18px)}
 #mp_box .mp-see{width:100%;margin-top:22px}
 #mp_box .mp-pre{margin:12px 0 0;padding:14px;font-size:13px;line-height:1.55;white-space:pre-wrap;overflow-wrap:anywhere;background:#120c0f;color:#e6d3db;border:1px solid #3a2530;border-radius:14px}
+#mp_box .mp-hint{margin:10px 0 0;font-size:13px;color:#b998a6}
+#mp_box .mp-sample{margin:8px 0 0;padding:14px;font-size:13px;line-height:1.6;font-style:normal;white-space:pre-wrap;background:#120c0f;color:#e6d3db;border:0;border-radius:14px}
 #mp_box .mp-off{display:none;margin:14px 0 0;color:#b998a6}
 #mp_box.mp-is-off .mp-off{display:block}
 #mp_box.mp-is-off .mp-body{display:none}

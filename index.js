@@ -1,13 +1,13 @@
-import { BASE, MOODS, LENGTHS, WRITING, MOODBOARD, GLM_REMINDER } from './rules.js';
+import { BASE, STYLES, VARY, MOODS, LENGTHS, WRITING, MOODBOARD, GLM_REMINDER } from './rules.js';
 
 const KEY = 'lckyones';
 const NAME = 'lckyones';
 const ctx = () => SillyTavern.getContext();
 
 const DEFAULTS = {
-    on: true, model: 'claude', length: 'char',
+    on: true, model: 'claude', style: 'tense', length: 'char', vary: true,
     moods: { etl: true, darkromance: true },
-    writing: { card: true, minds: true, slow: true, talk: true, plain: true },
+    writing: { card: true, minds: true, slow: true, think: true },
     moodboard: false,
 };
 
@@ -15,6 +15,7 @@ function settings() {
     const all = ctx().extensionSettings;
     const s = all[KEY] ??= structuredClone(DEFAULTS);
     for (const k of Object.keys(DEFAULTS)) if (s[k] === undefined) s[k] = structuredClone(DEFAULTS[k]);
+    for (const k of Object.keys(DEFAULTS.writing)) s.writing[k] ??= DEFAULTS.writing[k];
     return s;
 }
 
@@ -24,17 +25,30 @@ function mainText(s, raw) {
     const writing = pick(WRITING, s.writing);
     const moods = pick(MOODS, s.moods);
     const gap = m === 'glm' ? '\n' : '\n\n';
-    const out = [BASE[m]];
-    if (writing.length) out.push(`# Writing${gap}${writing.join(gap)}`);
+    const style = STYLES[s.style];
+    const out = [BASE[m], `# Voice\n${style[m]}\n\nA sample of the voice, with unrelated people. Match how it sounds and reuse nothing from it:\n<voice_sample>\n${style.sample}\n</voice_sample>`];
+    if (writing.length) out.push(`# Characters and pace${gap}${writing.join(gap)}`);
     if (moods.length) out.push(`# Tone of this story${gap}${moods.join(gap)}`);
     if (s.moodboard) out.push(`# Card\n${MOODBOARD.text}`);
     const text = out.join('\n\n');
     return raw ? text : ctx().substituteParams(text);
 }
 
-function endText(s, raw) {
+let lastOpen = '', lastClose = '';
+const draw = (list, skip) => { const l = list.filter(x => !skip.includes(Array.isArray(x) ? x[0] : x)); return l[Math.floor(Math.random() * l.length)]; };
+function varyText(chat) {
+    const prev = chat.findLast(m => m.role === 'assistant' && typeof m.content === 'string');
+    const skip = [lastOpen];
+    if (prev && /^["“«—]/.test(prev.content.replace(MOOD_RE, '').trim())) skip.push('talk');
+    const o = draw(VARY.open, skip), c = draw(VARY.close, [lastClose]);
+    lastOpen = o[0]; lastClose = c;
+    return `For this reply: open with ${o[1]}, and end on ${c}. If that would be out of character, ignore it.`;
+}
+
+function endText(s, raw, vary) {
     const out = [LENGTHS[s.length].text];
     if (s.moodboard) out[0] += ' The card at the top does not count.';
+    if (vary) out.push(vary);
     if (s.model === 'glm') out.push(GLM_REMINDER);
     const text = `[${out.join(' ')}]`;
     return raw ? text : ctx().substituteParams(text);
@@ -53,22 +67,33 @@ function dropOldMoodboards(chat, keepLast) {
 }
 
 // Só entra na resposta do RP. Resumos, legendas e outras chamadas de extensões ficam de fora.
-let waiting = false;
+let waiting = false, kind = '';
+const START = '[[lckyones:start]]', END = '[[lckyones:end]]';
+function put(chat, tag, text) {
+    const i = chat.findIndex(m => typeof m.content === 'string' && m.content.includes(tag));
+    if (i < 0) return false;
+    chat[i].content = chat[i].content.replace(tag, () => text).trim();
+    if (!chat[i].content) chat.splice(i, 1);
+    return true;
+}
 function onStart(type, _opts, dryRun) {
     if (dryRun) return;
+    kind = type;
     waiting = type !== 'quiet' && type !== 'impersonate';
 }
 function onPrompt(data) {
-    if (data.dryRun || !waiting) return;
-    waiting = false;
-    const s = settings();
-    if (!s.on) return;
     const chat = data.chat;
+    const s = settings();
+    const use = !data.dryRun && waiting && s.on;
+    if (!data.dryRun) waiting = false;
+    if (!use) { put(chat, START, ''); put(chat, END, ''); return; }
     dropOldMoodboards(chat, s.moodboard);
-    let last = chat.length;
-    for (let i = chat.length - 1; i >= 0; i--) if (chat[i].role === 'user') { last = i; break; }
-    chat.splice(last, 0, { role: 'system', content: endText(s) });
-    chat.unshift({ role: 'system', content: mainText(s) });
+    const end = endText(s, false, s.vary && kind !== 'continue' ? varyText(chat) : '');
+    if (!put(chat, END, end)) {
+        const last = chat.findLastIndex(m => m.role === 'user');
+        chat.splice(last < 0 ? chat.length : last, 0, { role: 'system', content: end });
+    }
+    if (!put(chat, START, mainText(s))) chat.unshift({ role: 'system', content: mainText(s) });
 }
 
 /* ---------- tela ---------- */
@@ -81,9 +106,12 @@ function html() {
     <p class="mp-off">Desligado. Nada daqui vai pra IA.</p>
     <div class="mp-body">
       <h4>Modelo</h4><div class="mp-grid mp-c">${chip('model', 'GLM', 'glm')}${chip('model', 'Claude', 'claude')}</div>
+      <h4>Estilo da escrita</h4><div class="mp-grid">${Object.entries(STYLES).map(([k, v]) => chip('style', v.label, k)).join('')}</div>
+      <p class="mp-hint"></p><blockquote class="mp-sample"></blockquote>
       <h4>Clima da história</h4><div class="mp-grid">${Object.entries(MOODS).map(([k, v]) => chip(`moods.${k}`, v.label)).join('')}</div>
       <h4>Tamanho da resposta</h4><div class="mp-grid">${Object.entries(LENGTHS).map(([k, v]) => chip('length', v.label, k)).join('')}</div>
-      <h4>Escrita</h4>${Object.entries(WRITING).map(([k, v]) => row(`writing.${k}`, v.label, v.hint)).join('')}
+      <h4>Personagem e ritmo</h4>${Object.entries(WRITING).map(([k, v]) => row(`writing.${k}`, v.label, v.hint)).join('')}
+      ${row('vary', VARY.label, VARY.hint)}
       ${row('moodboard', MOODBOARD.label, MOODBOARD.hint)}
       <button type="button" class="mp-chip mp-see">Ver o que vai pra IA</button>
       <pre class="mp-pre" hidden></pre>
@@ -99,8 +127,10 @@ function paint() {
         const v = read(s, b.dataset.set);
         b.setAttribute('aria-pressed', String(b.dataset.value ? v === b.dataset.value : !!v));
     });
+    box.querySelector('.mp-hint').textContent = STYLES[s.style].hint;
+    box.querySelector('.mp-sample').textContent = STYLES[s.style].sample;
     const pre = box.querySelector('.mp-pre');
-    if (!pre.hidden) pre.textContent = `NO COMEÇO DO PROMPT\n\n${mainText(s, true)}\n\n\nANTES DA SUA ÚLTIMA MENSAGEM\n\n${endText(s, true)}`;
+    if (!pre.hidden) pre.textContent = `NO COMEÇO DO PROMPT\n\n${mainText(s, true)}\n\n\nANTES DA SUA ÚLTIMA MENSAGEM\n\n${endText(s, true, s.vary ? 'For this reply: open with (sorteado), and end on (sorteado). If that would be out of character, ignore it.' : '')}`;
 }
 function onClick(e) {
     if (e.target === box || e.target.closest('.mp-x')) return box.close();
